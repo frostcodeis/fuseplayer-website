@@ -1,0 +1,2 @@
+5b84163a6c3cb346297d2517f3403f3b017199ede92d26bdabe3a55a319ae057  apple-codecs-20261129-sources.tar.gz
+16c73879561988a3df4b9963519c277c5f1965aeff5afac6f7be3d2e2bac39b4  apple-smb-8d8e19e-sources.tar.gz
