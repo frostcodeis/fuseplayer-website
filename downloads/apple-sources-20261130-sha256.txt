@@ -1,0 +1,2 @@
+8a876062e1ee812f0b1c2315e022c72edfa7096e4e6bf88a77b73108e08c2b2e  apple-codecs-20261130-pcm-sources.tar.gz
+16c73879561988a3df4b9963519c277c5f1965aeff5afac6f7be3d2e2bac39b4  apple-smb-8d8e19e-sources.tar.gz
