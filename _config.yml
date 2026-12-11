@@ -1,0 +1,3 @@
+# Keep release archives available in GitHub Releases without adding them to Pages.
+exclude:
+  - downloads/FusePlayer-tvOS-1237-LGPL-materials.zip
