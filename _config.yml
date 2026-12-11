@@ -1,3 +1,5 @@
 # Keep release archives available in GitHub Releases without adding them to Pages.
 exclude:
   - downloads/FusePlayer-tvOS-1237-LGPL-materials.zip
+  - downloads/FusePlayer-tvOS-1176-LGPL-materials.zip
+  - downloads/FusePlayer-tvOS-1177-LGPL-materials.zip
