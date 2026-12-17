@@ -1,0 +1,21 @@
+# FusePlayer Apple relinking instructions • historical corrections
+
+## Mac Catalyst 1256, 1258 and 1259
+
+In the Mac instructions, replace the sentence about five dynamic caption libraries in the original instructions with the following paragraph.
+
+The arm64 Mac Catalyst libraries for libass, FreeType, FriBidi, HarfBuzz and libunibreak are static inputs linked into the dynamic FuseCaptionKit framework. To replace one of these libraries, rebuild the caption inputs and relink FuseCaptionKit following the kit instructions. The replacement recipe builds from source. The original release used pinned upstream binary inputs. Different build recipes can produce different binaries.
+
+## tvOS 1172, 1174, 1175, 1176 and 1177
+
+Two historical recipes differ by four lines that add dated publisher comments to FFmpeg. The affected files are libavformat/tls_securetransport.c, libavcodec/videotoolbox.c, libavformat/hlsenc.c and libavformat/movenc.c. The changes cover Apple TLS support, Catalyst video properties and fragmented QuickTime audio. Both recipes implement the same functional changes. The publisher notice is dated 30 November 2026.
+
+* The 1172 kit contains the annotated recipe. The embedded build record refers to the earlier recipe without the dated comments.
+* Kits 1174 through 1177 contain the earlier recipe. Their embedded build records refer to the annotated recipe. The annotated recipe is available as `Sources/Codecs/build-apple-codecs.py` inside the [1172 kit](https://frostcodeis.github.io/fuseplayer-website/downloads/FusePlayer-tvOS-1172-LGPL-materials.zip). Verify that ZIP against [its checksum](https://frostcodeis.github.io/fuseplayer-website/downloads/FusePlayer-tvOS-1172-LGPL-materials.sha256).
+
+Use the matching application kit for your build. Verify all original checksums before making any changes. To obtain the annotated build recipe for 1174 through 1177, use a working copy of your matching kit. Copy only the annotated script into its corresponding location, preserving all application objects, resources and source archives from your matching kit. Check the copied script using `shasum -a 256 Sources/Codecs/build-apple-codecs.py`. Then follow the matching kit instructions, starting with a fresh build directory. The original script checksum in the working copy will change.
+
+| Recipe | SHA-256 of script |
+|---|---|
+| Annotated | `85dadb9b2630c51abc53ea5893fa21501278be55c316ae773abae19b4c8dac28` |
+| Earlier | `024fe514b75472b3fa8464c3fca1efa184e4619d8f23a19dc3fc7119c512b660` |
