@@ -1,1 +1,9 @@
-FusePlayer 1.0 build 12: one-time paid app (USD 1.99 US regular price) with unlimited basic playback and optional yearly Premium for online subtitle downloads, Trakt, SIMKL and Movie of the Night. Documents describe Google Play purchase verification on Google Cloud and persistent device metadata. Matching LGPL materials exclude proprietary source, signing keys and the publisher service key. Public website deployment and Google Play approval are separate steps.
+# FusePlayer for Android and Apple platforms
+
+FusePlayer plays personal media stored locally or on network servers. The app does not include video content. Google Play displays local prices and available Premium plans.
+
+- [Android product and compatibility](https://frostcodeis.github.io/fuseplayer-website/)
+- [Android support](support.html), [privacy](privacy.html), [terms](terms.html) and [license materials by build](licenses.html)
+- [Apple support and documentation](apple/)
+
+Use the relinking materials matching the version code installed on your device. Publication of a license package does not indicate store availability.
